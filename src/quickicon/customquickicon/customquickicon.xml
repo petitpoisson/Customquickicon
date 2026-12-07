@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="quickicon" method="upgrade">
+	<name>PLG_QUICKICON_CUSTOMQUICKICON</name>
+    <author>Xavier Spirlet</author>
+    <authorEmail>info@petitpoisson.be</authorEmail>
+    <authorUrl>https://www.petitpoisson.be</authorUrl>
+    <creationDate>August 2024</creationDate>
+	<version>1.1.0</version>
+    <copyright>Copyright (C) 2026 Petitpoisson - Xavier Spirlet</copyright>
+    <license>GNU/GPL Version 3 or later - https://www.gnu.org/licenses/gpl-3.0.html</license>
+	<description>PLG_QUICKICON_CUSTOMQUICKICON_DESC</description>
+	<namespace path="src">Joomla\Plugin\Quickicon\Customquickicon</namespace>
+	<files>
+		<folder plugin="customquickicon">services</folder>
+		<folder>src</folder>
+		<folder>language</folder>
+	</files>
+    <updateservers>
+		<server type="extension" name="Customquickicon updates">https://f001.backblazeb2.com/file/extupdates/customquickicon_update.xml</server>
+	</updateservers>
+	<languages>
+    	<language tag="en-GB">language/en-GB/plg_quickicon_customquickicon.ini</language>
+    	<language tag="en-GB">language/en-GB/plg_quickicon_customquickicon.sys.ini</language>
+    	<language tag="fr-FR">language/fr-FR/plg_quickicon_customquickicon.ini</language>
+    	<language tag="fr-FR">language/fr-FR/plg_quickicon_customquickicon.sys.ini</language>
+    </languages>
+	<config>
+		<fields name="params">
+			<fieldset name="basic">
+				<field
+                    name="icons"
+                    type="subform"
+                    label="JFIELD_CQI_ICONS_LABEL"
+                    description="JFIELD_CQI_ICONS_DESC"
+                    multiple="true"
+                    layout="joomla.form.field.subform.repeatable">
+                    <form>
+                        <field
+                            name="button_text"
+                            type="text"
+                            label="JFIELD_CQI_BTNLABEL"
+                            description="JFIELD_CQI_BTNDESC"
+                            default="Custom quickicon"
+                        />
+                        <field
+                            name="dest_url"
+                            type="text"
+                            label="JFIELD_CQI_DULABEL"
+                            description="JFIELD_CQI_DUDESC"
+                            default="#"
+                        />
+                        <field
+                            name="button_class"
+                            type="text"
+                            label="JFIELD_CQI_CLASSLABEL"
+                            default="picture fa fa-calendar-check"
+                        />
+                        <field 
+                        	name="tooltip_text"
+                        	type="text"
+                        	label="JFIELD_CQI_TTLABEL"
+                        	description="JFIELD_CQI_TTDESC"
+                        	default=""
+                        />
+                    </form>
+                </field>
+			</fieldset>
+		</fields>
+	</config>
+
+</extension>

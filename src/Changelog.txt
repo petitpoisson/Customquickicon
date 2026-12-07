@@ -1,0 +1,15 @@
+1.1
+- Added support for muultiple quick icons
+- Added support for tooltips
+- Fixed language files location
+
+1.0.3
+- Minor language fix
+- Added necessary config to ensure Joomla 6 compatibility (1.0.2 is Joomla 6 compatible but might not install properly)
+
+1.0.2
+- Fixed a rare exception where a NOTICE could be thrown by the provider.php, compaining that only variables should be passed by reference
+- Fixed version strings
+
+1.0.1
+Initial release
